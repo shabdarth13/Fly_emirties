@@ -1,0 +1,18 @@
+U.S. Airline Performance & Delay Analysis Report
+1. Introduction
+This project aims to analyse the performance of Fly Emirates airline using a dataset that
+includes details about Flights, Airports, and Airlines. The analysis covers flight delays,
+cancellations, airport traffic, and time-based patterns, using SQL for data transformation
+and Power BI for visualization. The project focuses on identifying key factors that impact
+flight performance and extracting business insights to improve operational efficiency.
+ 2. Tools Used
+ PostgreSQL (psql): For SQL querying and data manipulation.
+ Power BI: For data visualization and interactive dashboard creation.
+ Microsoft Word: For analytical report writing.
+ Microsoft Powerpoint: For impactful presentation.
+3. Data Sources
+ flights.csv: Contains over 5.8 million records of domestic flights with delay
+information.
+ airports.csv: Contains metadata of airports including IATA codes and geographic
+details.
+ airlines.csv: Includes airline codes and names
